@@ -1,6 +1,4 @@
-
 # Diary Entry Program
-
 import os
 import datetime
 

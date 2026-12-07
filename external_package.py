@@ -1,4 +1,3 @@
-
 # Requires colorama; install with: pip install colorama
 
 from colorama import Fore, Style, init

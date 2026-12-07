@@ -1,7 +1,5 @@
-
 # Import BankAccount from bank.py
 from bank import BankAccount
-
 
 # Child class
 class SavingsAccount(BankAccount):
@@ -24,7 +22,6 @@ class SavingsAccount(BankAccount):
             f"Balance: ${self.balance:.2f}, "
             f"Interest Rate: {self.interest_rate}%"
         )
-
 
 # Test SavingsAccount
 if __name__ == "__main__":

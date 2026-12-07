@@ -1,10 +1,8 @@
-
 # Custom exception for insufficient funds
 class InsufficientFundsError(Exception):
     pass
 
-
-# Base class
+# Base class, initialization for a bank account
 class BankAccount:
 
     def __init__(self, account_number, owner, balance=0):
